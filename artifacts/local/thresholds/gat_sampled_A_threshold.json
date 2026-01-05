@@ -1,0 +1,7 @@
+{
+  "threshold": 0.9724905490875244,
+  "policy": "best_f1_on_validation",
+  "val_f1": 0.8159319412219643,
+  "val_precision": 0.8986371379897785,
+  "val_recall": 0.7471671388101983
+}

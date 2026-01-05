@@ -1,0 +1,10 @@
+{
+  "dim": 64,
+  "walk_length": 20,
+  "num_walks": 10,
+  "window": 10,
+  "min_count": 1,
+  "workers": 2,
+  "seed": 42,
+  "train_edges_path": "/content/gdrive/MyDrive/GNN_pressure/data/train_edges.csv"
+}

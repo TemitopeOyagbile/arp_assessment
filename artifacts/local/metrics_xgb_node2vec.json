@@ -1,0 +1,35 @@
+{
+  "model": "xgb_rw_embeddings_hist",
+  "val_pr_auc": 0.5386012717638703,
+  "val_roc_auc": 0.9436691527694583,
+  "test_pr_auc": 0.5157661211430432,
+  "test_roc_auc": 0.9351765465906261,
+  "best_threshold_from_val": {
+    "threshold": 0.99,
+    "f1": 0.5657788539144472,
+    "precision": 0.7031093279839519,
+    "recall": 0.47332883187035785
+  },
+  "tabular_feature_cols": [
+    "Amount",
+    "time_seconds",
+    "time_hour",
+    "Payment_currency",
+    "Received_currency",
+    "Sender_bank_location",
+    "Receiver_bank_location",
+    "Payment_type"
+  ],
+  "embedding_dim": 32,
+  "embedding_edge_features": "src,dst,diff,hadamard",
+  "best_iteration": 3224,
+  "paths": {
+    "model": "/content/gdrive/MyDrive/GNN_pressure/models/xgb_rw_embeddings_hist.json",
+    "val_pr": "/content/gdrive/MyDrive/GNN_pressure/plots/xgb_rw_val_pr.png",
+    "val_roc": "/content/gdrive/MyDrive/GNN_pressure/plots/xgb_rw_val_roc.png",
+    "val_cm": "/content/gdrive/MyDrive/GNN_pressure/plots/xgb_rw_val_cm.png",
+    "test_pr": "/content/gdrive/MyDrive/GNN_pressure/plots/xgb_rw_test_pr.png",
+    "test_roc": "/content/gdrive/MyDrive/GNN_pressure/plots/xgb_rw_test_roc.png",
+    "test_cm": "/content/gdrive/MyDrive/GNN_pressure/plots/xgb_rw_test_cm.png"
+  }
+}

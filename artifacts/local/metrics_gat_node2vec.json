@@ -1,0 +1,54 @@
+{
+  "run_name": "gat_node2vec_sampled_A",
+  "use_node2vec": true,
+  "val_pr_auc": 0.6546490122390547,
+  "val_roc_auc": 0.9951320938508513,
+  "test_pr_auc": 0.710046658057368,
+  "test_roc_auc": 0.9932741531762198,
+  "precision_at_5000": 0.2646,
+  "recall_at_5000": 0.7796110783736004,
+  "k_frac_0p001": 1426,
+  "precision_at_k_frac": 0.7741935483870968,
+  "recall_at_k_frac": 0.6505598114319388,
+  "threshold": 0.9029218554496765,
+  "threshold_policy": "best_f1_on_validation",
+  "val_best_f1": 0.6835138387484959,
+  "val_precision_at_best_f1": 0.788159111933395,
+  "val_recall_at_best_f1": 0.603399433427762,
+  "confusion_matrix": [
+    [
+      1423787,
+      244
+    ],
+    [
+      617,
+      1080
+    ]
+  ],
+  "precision_at_threshold": 0.8157099697885196,
+  "recall_at_threshold": 0.6364172068355922,
+  "plots": {
+    "test_pr_curve": "/content/drive/MyDrive/Final_GNN_Project/results/plots/gat_node2vec_sampled_a_test_pr_curve.png",
+    "test_roc_curve": "/content/drive/MyDrive/Final_GNN_Project/results/plots/gat_node2vec_sampled_a_test_roc_curve.png",
+    "test_confusion": "/content/drive/MyDrive/Final_GNN_Project/results/plots/gat_node2vec_sampled_a_test_confusion_thr.png",
+    "test_score_distribution": "/content/drive/MyDrive/Final_GNN_Project/results/plots/gat_node2vec_sampled_a_test_score_distribution.png"
+  },
+  "model_path": "/content/drive/MyDrive/Final_GNN_Project/models/gat_node2vec_sampled_A.pt",
+  "timestamp_utc": "2025-12-26 11:06:34",
+  "seed": 42,
+  "loader": {
+    "num_neighbors": [
+      15,
+      10
+    ],
+    "batch_size": 4096
+  },
+  "model_config": {
+    "in_channels": 70,
+    "hidden_channels": 128,
+    "heads": 4,
+    "num_layers": 2,
+    "edge_attr_dim": 9,
+    "dropout": 0.3
+  }
+}

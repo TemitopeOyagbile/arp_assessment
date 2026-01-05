@@ -1,0 +1,16 @@
+feature,mean_abs_shap,group
+n2v_had_6,0.28831136,Node2Vec
+n2v_had_28,0.23380971,Node2Vec
+n2v_had_24,0.22407202,Node2Vec
+n2v_src_27,0.2130958,Node2Vec
+n2v_diff_18,0.18759361,Node2Vec
+n2v_dst_24,0.1831887,Node2Vec
+n2v_had_19,0.1735189,Node2Vec
+n2v_diff_10,0.16852015,Node2Vec
+n2v_had_22,0.16775556,Node2Vec
+n2v_dst_13,0.16357139,Node2Vec
+n2v_dst_1,0.16215667,Node2Vec
+n2v_dst_22,0.15733191,Node2Vec
+n2v_had_26,0.15624353,Node2Vec
+n2v_had_25,0.15464279,Node2Vec
+n2v_dst_31,0.1532421,Node2Vec

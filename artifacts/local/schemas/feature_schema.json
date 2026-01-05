@@ -1,0 +1,6 @@
+{
+  "node_x_dim": 6,
+  "node2vec_dim": 64,
+  "x_final_dim": 70,
+  "edge_attr_dim": 9
+}

@@ -1,0 +1,7 @@
+{
+  "in_channels": 70,
+  "hidden_channels": 128,
+  "num_layers": 2,
+  "edge_attr_dim": 9,
+  "dropout": 0.2
+}

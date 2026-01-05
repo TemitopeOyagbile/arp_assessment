@@ -1,0 +1,37 @@
+{
+  "val_pr_auc": 0.0009903740134836756,
+  "val_roc_auc": 0.5000014041827796,
+  "test_pr_auc": 0.001190269111639808,
+  "test_roc_auc": 0.5,
+  "threshold_policy": {
+    "type": "f1_max_on_val",
+    "threshold": 0.06377207487821579,
+    "val_f1": 0.0019787868999262158,
+    "val_precision": 0.0009903733188377842,
+    "val_recall": 1.0
+  },
+  "test_confusion_matrix": {
+    "tn": 0,
+    "fp": 1424031,
+    "fn": 0,
+    "tp": 1697
+  },
+  "test_precision_at_threshold": 0.001190269111639808,
+  "test_recall_at_threshold": 1.0,
+  "precision_at_k_fixed": {
+    "k": 5000,
+    "precision": 0.0007999999797903001,
+    "recall": 0.002357100835070014
+  },
+  "precision_at_k_frac": {
+    "k": 1425,
+    "precision": 0.0,
+    "recall": 0.0
+  },
+  "train_time_sec": 667.5292680263519,
+  "best_val_pr_auc": 0.0009903740134836756,
+  "focal_loss": {
+    "alpha": 0.25,
+    "gamma": 2.0
+  }
+}

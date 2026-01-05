@@ -1,0 +1,17 @@
+{
+  "default_name": "gdrive_dataset",
+  "sources": [
+    {
+      "name": "gdrive_dataset",
+      "url": "https://drive.google.com/uc?export=download&id=1kZxqsXcWmsyiJpeTSdq7pfxlRmGVTRTh",
+      "format": "csv",
+      "description": "Full dataset hosted on Google Drive (direct download)."
+    },
+    {
+      "name": "sample_edges",
+      "url": "local://data/sample_edges.csv",
+      "format": "csv",
+      "description": "Small included sample for quick demo."
+    }
+  ]
+}

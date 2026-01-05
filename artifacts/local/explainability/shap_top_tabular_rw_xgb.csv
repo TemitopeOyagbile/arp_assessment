@@ -1,0 +1,9 @@
+feature,mean_abs_shap,group
+Amount,0.8725866,Tabular
+Received_currency,0.59982,Tabular
+Payment_type,0.5633476,Tabular
+Payment_currency,0.18652377,Tabular
+Receiver_bank_location,0.1116025,Tabular
+time_seconds,0.049593266,Tabular
+time_hour,0.014635547,Tabular
+Sender_bank_location,0.014151834,Tabular

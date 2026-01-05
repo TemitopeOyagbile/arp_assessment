@@ -1,0 +1,11 @@
+{
+  "method": "random_walk_word2vec",
+  "trained_on": "train_sampled_edges.csv",
+  "dim": 32,
+  "walk_length": 10,
+  "num_walks_per_node": 2,
+  "window": 5,
+  "epochs": 3,
+  "seed": 42,
+  "embeddings_path": "/content/gdrive/MyDrive/GNN_pressure/artifacts/rw_embeddings_sampled_dim32.npz"
+}

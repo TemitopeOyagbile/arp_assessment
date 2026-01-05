@@ -1,0 +1,4 @@
+{
+  "threshold": 0.45717325546296245,
+  "policy": "best_f1_on_validation"
+}

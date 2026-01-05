@@ -1,0 +1,98 @@
+{
+  "version": "1.1",
+  "task": "edge_classification",
+  "models": [
+    {
+      "key": "xgb_baseline",
+      "name": "XGBoost",
+      "family": "XGBoost",
+      "uses_node2vec": false,
+      "artifact_url": "local://artifacts/local/models/xgb_baseline.json",
+      "artifact_type": "xgboost_json",
+      "metrics_url": "local://artifacts/local/metrics_xgb_baseline.json",
+      "plots": {
+        "roc": "local://artifacts/local/plots/xgb_base_hist_test_roc.png",
+        "pr": "local://artifacts/local/plots/xgb_base_hist_test_pr.png",
+        "cm": "local://artifacts/local/plots/xgb_base_hist_test_cm.png"
+      }
+    },
+    {
+      "key": "xgb_node2vec",
+      "name": "XGBoost + Node2Vec",
+      "family": "XGBoost",
+      "uses_node2vec": true,
+      "artifact_url": "local://artifacts/local/models/xgb_node2vec.json",
+      "artifact_type": "xgboost_json",
+      "metrics_url": "local://artifacts/local/metrics_xgb_node2vec.json",
+      "plots": {
+        "roc": "local://artifacts/local/plots/xgb_rw_test_roc.png",
+        "pr": "local://artifacts/local/plots/xgb_rw_test_pr.png",
+        "cm": "local://artifacts/local/plots/xgb_rw_test_cm.png",
+        "shap_summary_bar": "local://artifacts/local/plots/shap_summary_bar_rw_xgb.png",
+        "shap_summary_beeswarm": "local://artifacts/local/plots/shap_summary_beeswarm_rw_xgb.png"
+      }
+    },
+    {
+      "key": "gcn_baseline",
+      "name": "GCN",
+      "family": "GNN",
+      "uses_node2vec": false,
+      "artifact_url": "local://artifacts/local/models/gcn_baseline.pt",
+      "artifact_type": "torch_state_dict",
+      "metrics_url": "local://artifacts/local/metrics_gcn_baseline.json",
+      "threshold_url": "local://artifacts/local/thresholds/gcn_baseline_threshold.json",
+      "plots": {
+        "roc": "local://artifacts/local/plots/gcn_sampled_A_tuned_test_roc_curve.png",
+        "pr": "local://artifacts/local/plots/gcn_Sampled_A_tuned_test_pr_curve.png",
+        "cm": "local://artifacts/local/plots/gcn_sampled_A_tuned_test_confusion_matrix.png"
+      }
+    },
+    {
+      "key": "gcn_node2vec",
+      "name": "GCN + Node2Vec",
+      "family": "GNN",
+      "uses_node2vec": true,
+      "artifact_url": "local://artifacts/local/models/gcn_node2vec.pt",
+      "artifact_type": "torch_state_dict",
+      "metrics_url": "local://artifacts/local/metrics_gcn_node2vec.json",
+      "threshold_url": "local://artifacts/local/thresholds/gcn_node2vec_threshold.json",
+      "plots": {
+        "roc": "local://artifacts/local/plots/gcn_node2vec_sampled_A_tuned_test_roc_curve.png",
+        "pr": "local://artifacts/local/plots/gcn_node2vec_sampled_A_tuned_test_pr_curve.png",
+        "cm": "local://artifacts/local/plots/gcn_node2vec_sampled_A_test_confusion_matrix.png"
+      }
+    },
+    {
+      "key": "gat_baseline",
+      "name": "GAT",
+      "family": "GNN",
+      "uses_node2vec": false,
+      "artifact_url": "local://artifacts/local/models/gat_sampled_A.pt",
+      "artifact_type": "torch_state_dict",
+      "metrics_url": "local://artifacts/local/metrics_gat_baseline.json",
+      "threshold_url": "local://artifacts/local/thresholds/gat_sampled_A_threshold.json",
+      "plots": {
+        "roc": "local://artifacts/local/plots/gat_sampled_a_test_roc_curve.png",
+        "pr": "local://artifacts/local/plots/gat_sampled_a_test_pr_curve.png",
+        "cm": "local://artifacts/local/plots/gat_sampled_a_test_confusion_thr.png",
+        "dist": "local://artifacts/local/plots/gat_sampled_a_test_score_distribution.png"
+      }
+    },
+    {
+      "key": "gat_node2vec",
+      "name": "GAT + Node2Vec",
+      "family": "GNN",
+      "uses_node2vec": true,
+      "artifact_url": "local://artifacts/local/models/gat_node2vec_sampled_A.pt",
+      "artifact_type": "torch_state_dict",
+      "metrics_url": "local://artifacts/local/metrics_gat_node2vec.json",
+      "threshold_url": "local://artifacts/local/thresholds/gat_node2vec_sampled_A_threshold.json",
+      "plots": {
+        "roc": "local://artifacts/local/plots/gat_node2vec_sampled_a_test_roc_curve.png",
+        "pr": "local://artifacts/local/plots/gat_node2vec_sampled_a_test_pr_curve.png",
+        "cm": "local://artifacts/local/plots/gat_node2vec_sampled_a_test_confusion_thr.png",
+        "dist": "local://artifacts/local/plots/gat_node2vec_sampled_a_test_score_distribution.png"
+      }
+    }
+  ]
+}
