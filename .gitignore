@@ -4,3 +4,7 @@ __pycache__/
 .DS_Store
 .vscode/
 .ipynb_checkpoints/
+
+# large artifacts
+artifacts/local/explainability/
+*.pt
